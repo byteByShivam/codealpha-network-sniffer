@@ -1,0 +1,27 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Packet captures may contain private traffic
+captures/*.pcap
+captures/*.pcapng
+*.pcap
+*.pcapng
+
+# Logs and temporary files
+logs/*
+!logs/.gitkeep
+*.log
+*.tmp
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
